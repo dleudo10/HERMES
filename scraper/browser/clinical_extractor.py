@@ -145,7 +145,7 @@ class ClinicalExtractor:
         Ingresa al módulo RESUMEN.
         """
 
-        menu_frame = await self.wait_for_frame('menu"')
+        menu_frame = await self.wait_for_frame('menu"', timeout=30000)
 
         menu_resumen = menu_frame.get_by_text("RESUMEN", exact=True)
 
